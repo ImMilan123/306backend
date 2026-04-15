@@ -1,0 +1,6 @@
+node_modules/
+.env
+labsuser.pem
+*.pem
+.DS_Store
+.idea/
